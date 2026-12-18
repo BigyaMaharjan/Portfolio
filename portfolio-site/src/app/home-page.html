@@ -2,41 +2,21 @@
   <section id="top" class="hero" aria-labelledby="hero-title">
     <div class="page-shell hero__grid">
       <div class="hero__copy" data-sc-in>
-        <p class="eyebrow hero__eyebrow">{{ profile.title }} / {{ profile.location }}</p>
-        <h1 id="hero-title" class="hero__title">
-          I build backend systems
-          <span class="gradient-text">that hold up.</span>
-        </h1>
+        <p class="eyebrow">{{ profile.title }} / {{ profile.location }}</p>
+        <h1 id="hero-title" class="hero__title">I build backend systems that hold up</h1>
         <p class="hero__lede">{{ profile.longBio }}</p>
         <div class="hero__actions">
           <a class="button button--primary" href="#work"
             >See my work <span aria-hidden="true">&#8595;</span></a
           >
-        </div>
-        <div class="hero__meta">
-          <span class="hero__badge">
-            <span class="hero__dot" aria-hidden="true"></span>{{ profile.availability }}
+          <span class="hero__status">
+            <span class="status-led" aria-hidden="true"></span>{{ profile.availability }}
           </span>
         </div>
       </div>
 
       <div class="hero__aside" data-sc-in>
-        <div class="hero__avatar">
-          <app-avatar [size]="300" />
-        </div>
-        <ul class="hero__floats" aria-hidden="true">
-          @for (slug of heroLogos; track slug; let i = $index) {
-            <li [attr.data-i]="i">
-              <img
-                [src]="'/tech-icons/' + slug + '-original.svg'"
-                alt=""
-                width="28"
-                height="28"
-                loading="lazy"
-              />
-            </li>
-          }
-        </ul>
+        <app-avatar [size]="320" />
       </div>
     </div>
 
@@ -49,7 +29,7 @@
   <section id="about" class="section about" aria-labelledby="about-title">
     <div class="page-shell about__grid">
       <div class="about__aside" data-sc-in>
-        <p class="eyebrow">01 / About</p>
+        <p class="eyebrow">About</p>
         <div class="about__block">
           <span class="mono">Focus areas</span>
           <div class="tag-list">
@@ -69,7 +49,7 @@
       </div>
 
       <div class="about__copy" data-sc-in>
-        <h2 id="about-title">Curious about how things work, then how to make them better.</h2>
+        <h2 id="about-title">Curious about how things work, then how to make them better</h2>
         <p class="about__lead">{{ profile.shortBio }}</p>
         <p>{{ profile.longBio }}</p>
       </div>
@@ -80,8 +60,8 @@
     <div class="page-shell">
       <div class="section-head">
         <div class="section-head__text">
-          <p class="eyebrow">02 / Tech stack</p>
-          <h2 id="stack-title">Tools I reach for, end to end.</h2>
+          <p class="eyebrow">Tech stack</p>
+          <h2 id="stack-title">Tools I reach for, end to end</h2>
           <p>
             One shared toolbox across every system I build. Grouped by where it sits in the stack,
             not by project.
@@ -126,8 +106,8 @@
     <div class="page-shell">
       <div class="section-head">
         <div class="section-head__text">
-          <p class="eyebrow">03 / Work</p>
-          <h2 id="work-title">Systems I've shipped.</h2>
+          <p class="eyebrow">Work</p>
+          <h2 id="work-title">Systems I've shipped</h2>
           <p>Five builds across four domains. Each one opens the full case study.</p>
         </div>
         <span class="section-index">{{ projects.length }} systems</span>
@@ -155,8 +135,8 @@
     <div class="page-shell">
       <div class="section-head">
         <div class="section-head__text">
-          <p class="eyebrow">04 / Journey</p>
-          <h2 id="journey-title">From classroom to production.</h2>
+          <p class="eyebrow">Journey</p>
+          <h2 id="journey-title">From classroom to production</h2>
           <p>Gamer first, developer after. The path that led to backend work.</p>
         </div>
       </div>
@@ -190,7 +170,7 @@
         <div class="player-card__top">
           <app-avatar [size]="96" />
           <div>
-            <span class="mono player-card__level">LVL. SOFTWARE DEVELOPER</span>
+            <span class="mono player-card__level">Lvl. Software developer</span>
             <h3>{{ profile.name }}</h3>
             <p>{{ profile.title }}</p>
           </div>
@@ -206,8 +186,8 @@
       </aside>
 
       <div class="stats__blocks">
-        <p class="eyebrow">05 / By the numbers</p>
-        <h2 id="stats-title" class="stats__title">Real figures, no filler.</h2>
+        <p class="eyebrow">By the numbers</p>
+        <h2 id="stats-title" class="stats__title">What the work added up to</h2>
         <div class="stats__inner">
           @for (stat of playerStats; track stat.label) {
             <article class="stat" data-sc-in>
@@ -226,7 +206,7 @@
 
   <section id="contact" class="section contact" aria-labelledby="contact-title">
     <div class="page-shell contact__inner" data-sc-in>
-      <p class="eyebrow">06 / Contact</p>
+      <p class="eyebrow">Contact</p>
       <h2 id="contact-title">Have a system that needs a closer look?</h2>
       <p class="contact__lede">
         I'm open to backend engineering work where the interesting part is making the whole system

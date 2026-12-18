@@ -36,7 +36,6 @@ export class App implements AfterViewInit {
   readonly profile = profile;
   readonly menuOpen = signal(false);
   readonly currentYear = new Date().getFullYear();
-  private readonly pointerFine = window.matchMedia('(pointer: fine)').matches;
   private progressFrame = 0;
 
   @ViewChild('primaryNav') private primaryNav?: ElementRef<HTMLElement>;
@@ -49,7 +48,7 @@ export class App implements AfterViewInit {
     effect(() => {
       this.meta.updateTag({
         name: 'theme-color',
-        content: this.themePreference.theme() === 'dark' ? '#0a0e1f' : '#eef1ff',
+        content: this.themePreference.theme() === 'dark' ? '#141415' : '#fafafa',
       });
     });
 
@@ -80,17 +79,6 @@ export class App implements AfterViewInit {
         cancelAnimationFrame(this.progressFrame);
       }
     });
-  }
-
-  @HostListener('document:pointermove', ['$event'])
-  handlePointerMove(event: PointerEvent): void {
-    if (!this.pointerFine) {
-      return;
-    }
-
-    document.documentElement.style.setProperty('--pointer-x', `${event.clientX}px`);
-    document.documentElement.style.setProperty('--pointer-y', `${event.clientY}px`);
-    document.documentElement.classList.add('pointer-active');
   }
 
   @HostListener('document:keydown', ['$event'])

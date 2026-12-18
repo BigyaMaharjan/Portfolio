@@ -20,10 +20,10 @@
   max-width: 900px;
   margin: 18px 0;
   font-family: var(--font-display);
-  font-size: clamp(44px, 8vw, 92px);
-  font-weight: 700;
-  letter-spacing: -0.05em;
-  line-height: 0.98;
+  font-size: clamp(44px, 7vw, 80px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.04;
 }
 .case-intro {
   max-width: 720px;
