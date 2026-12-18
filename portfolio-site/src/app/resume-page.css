@@ -12,6 +12,7 @@
   margin: 10px 0;
   font-family: var(--font-display);
   font-size: clamp(42px, 6vw, 68px);
+  font-weight: 400;
   line-height: 1;
 }
 .resume-heading p:last-child {

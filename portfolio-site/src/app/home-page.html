@@ -2,27 +2,56 @@
   <section id="top" class="hero" aria-labelledby="hero-title">
     <div class="page-shell hero__grid">
       <div class="hero__copy" data-sc-in>
-        <p class="eyebrow">{{ profile.title }} / {{ profile.location }}</p>
-        <h1 id="hero-title" class="hero__title">I build backend systems that hold up</h1>
-        <p class="hero__lede">{{ profile.longBio }}</p>
+        <h1 id="hero-title" class="hero__title">{{ profile.name }}</h1>
+        <p class="hero__lede">
+          Backend developer in Kathmandu, working mostly in .NET. I like finding out how a system
+          works, then making it work better.
+        </p>
         <div class="hero__actions">
           <a class="button button--primary" href="#work"
             >See my work <span aria-hidden="true">&#8595;</span></a
           >
-          <span class="hero__status">
-            <span class="status-led" aria-hidden="true"></span>{{ profile.availability }}
-          </span>
+          <a class="button button--ghost" [href]="profile.resumeUrl" download>Résumé</a>
         </div>
+        <p class="hero__meta">
+          <span class="hero__status"
+            ><span class="status-led" aria-hidden="true"></span>{{ profile.availability }}</span
+          >
+          <span aria-hidden="true">·</span>
+          <span class="mono">{{ kathmanduTime() }} in Kathmandu, UTC+5:45</span>
+        </p>
       </div>
 
-      <div class="hero__aside" data-sc-in>
-        <app-avatar [size]="320" />
-      </div>
-    </div>
-
-    <div class="hero__scroll page-shell" aria-hidden="true">
-      <span class="mono">Scroll</span>
-      <span class="hero__scroll-line"></span>
+      <aside class="player-card" data-sc-in aria-label="Player card">
+        <div class="player-card__top">
+          <app-avatar [size]="96" />
+          <div>
+            <span class="mono player-card__level">Player 1</span>
+            <p class="player-card__name">{{ profile.name }}</p>
+            <p class="player-card__class">Lvl. Software developer</p>
+          </div>
+        </div>
+        <dl class="player-card__facts">
+          @for (fact of cardFacts; track fact.key) {
+            <div>
+              <dt>{{ fact.key }}</dt>
+              <dd>{{ fact.value }}</dd>
+            </div>
+          }
+        </dl>
+        <p class="player-card__label mono">Stats</p>
+        <dl class="player-card__stats">
+          @for (stat of playerStats; track stat.label) {
+            <div>
+              <dt>{{ stat.label }}</dt>
+              <dd>
+                <span [attr.data-sc-count]="'0 ' + stat.target">{{ stat.target }}</span
+                >{{ stat.suffix }}
+              </dd>
+            </div>
+          }
+        </dl>
+      </aside>
     </div>
   </section>
 
@@ -85,8 +114,8 @@
                       class="tech-chip__logo"
                       [src]="'/tech-icons/' + item.slug + '-original.svg'"
                       [alt]="item.name + ' logo'"
-                      width="22"
-                      height="22"
+                      width="20"
+                      height="20"
                       loading="lazy"
                     />
                   } @else {
@@ -113,21 +142,21 @@
         <span class="section-index">{{ projects.length }} systems</span>
       </div>
 
-      <div class="work__grid">
+      <ol class="work-index">
         @for (project of projects; track project.slug; let i = $index) {
-          <a class="work-card" [routerLink]="['/work', project.slug]" data-sc-in>
-            <div class="work-card__top">
-              <span class="work-card__index mono">0{{ i + 1 }}</span>
-              <span class="work-card__cat">{{ project.category }}</span>
-            </div>
-            <h3 class="work-card__title">{{ project.name }}</h3>
-            <p class="work-card__lead">{{ project.oneLiner }}</p>
-            <span class="work-card__cta"
-              >Read case study <span aria-hidden="true">&#8594;</span></span
-            >
-          </a>
+          <li data-sc-in>
+            <a class="work-row" [routerLink]="['/work', project.slug]">
+              <span class="work-row__index mono">0{{ i + 1 }}</span>
+              <span class="work-row__main">
+                <span class="work-row__name">{{ project.name }}</span>
+                <span class="work-row__lead">{{ project.oneLiner }}</span>
+              </span>
+              <span class="work-row__cat mono">{{ project.category }}</span>
+              <span class="work-row__arrow" aria-hidden="true">&#8594;</span>
+            </a>
+          </li>
         }
-      </div>
+      </ol>
     </div>
   </section>
 
@@ -164,58 +193,13 @@
     </div>
   </section>
 
-  <section id="stats" class="section stats" aria-labelledby="stats-title">
-    <div class="page-shell stats__grid">
-      <aside class="player-card" data-sc-in aria-label="Developer profile card">
-        <div class="player-card__top">
-          <app-avatar [size]="96" />
-          <div>
-            <span class="mono player-card__level">Lvl. Software developer</span>
-            <h3>{{ profile.name }}</h3>
-            <p>{{ profile.title }}</p>
-          </div>
-        </div>
-        <dl class="player-card__facts">
-          @for (fact of cardFacts; track fact.key) {
-            <div>
-              <dt>{{ fact.key }}</dt>
-              <dd>{{ fact.value }}</dd>
-            </div>
-          }
-        </dl>
-      </aside>
-
-      <div class="stats__blocks">
-        <p class="eyebrow">By the numbers</p>
-        <h2 id="stats-title" class="stats__title">What the work added up to</h2>
-        <div class="stats__inner">
-          @for (stat of playerStats; track stat.label) {
-            <article class="stat" data-sc-in>
-              <span class="stat__value"
-                ><span [attr.data-sc-count]="'0 ' + stat.target">{{ stat.target }}</span
-                ><span>{{ stat.suffix }}</span></span
-              >
-              <h3>{{ stat.label }}</h3>
-              <p>{{ stat.note }}</p>
-            </article>
-          }
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section id="contact" class="section contact" aria-labelledby="contact-title">
     <div class="page-shell contact__inner" data-sc-in>
       <p class="eyebrow">Contact</p>
-      <h2 id="contact-title">Have a system that needs a closer look?</h2>
-      <p class="contact__lede">
-        I'm open to backend engineering work where the interesting part is making the whole system
-        easier to reason about.
-      </p>
+      <h2 id="contact-title">Say hello</h2>
+      <p class="contact__lede">I'm open to backend work. Email reaches me fastest.</p>
+      <a class="contact__email" [href]="'mailto:' + profile.email">{{ profile.email }}</a>
       <div class="contact__actions">
-        <a class="button button--primary" [href]="'mailto:' + profile.email"
-          >Email me <span aria-hidden="true">&#8599;</span></a
-        >
         <button class="button" type="button" (click)="copyEmail()">Copy email</button>
         <a class="button button--ghost" [href]="profile.resumeUrl" download>Download résumé</a>
       </div>

@@ -44,6 +44,7 @@
       <a routerLink="/" fragment="stack" (click)="closeMenu()">Stack</a>
       <a routerLink="/" fragment="work" (click)="closeMenu()">Work</a>
       <a routerLink="/" fragment="journey" (click)="closeMenu()">Journey</a>
+      <a routerLink="/" fragment="contact" (click)="closeMenu()">Contact</a>
       <button
         class="theme-toggle"
         type="button"
@@ -60,9 +61,6 @@
         }}</span>
         <span>{{ themePreference.theme() === 'dark' ? 'Light' : 'Dark' }}</span>
       </button>
-      <a class="nav-cta" routerLink="/" fragment="contact" (click)="closeMenu()"
-        >Let's talk <span aria-hidden="true">&#8599;</span></a
-      >
     </nav>
   </div>
   <span #scrollProgress class="site-header__progress" aria-hidden="true"></span>

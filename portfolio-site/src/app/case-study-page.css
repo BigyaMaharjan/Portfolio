@@ -21,8 +21,8 @@
   margin: 18px 0;
   font-family: var(--font-display);
   font-size: clamp(44px, 7vw, 80px);
-  font-weight: 500;
-  letter-spacing: -0.03em;
+  font-weight: 400;
+  letter-spacing: -0.02em;
   line-height: 1.04;
 }
 .case-intro {
@@ -84,9 +84,9 @@
 .case-section h2 {
   margin: 10px 0 14px;
   font-family: var(--font-display);
-  font-size: 22px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
 }
 .case-section h3 {
   font-size: 13px;
@@ -155,6 +155,7 @@
 }
 .related-work h2 {
   font-family: var(--font-display);
+  font-weight: 400;
 }
 .related-work__link {
   display: inline-flex;
@@ -172,9 +173,9 @@
 }
 .case-contact h2 {
   font-family: var(--font-display);
-  font-size: clamp(20px, 3vw, 30px);
-  font-weight: 600;
-  letter-spacing: -0.03em;
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 400;
+  letter-spacing: -0.01em;
 }
 .case-empty {
   max-width: 690px;
