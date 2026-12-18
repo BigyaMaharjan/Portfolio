@@ -39,7 +39,7 @@ export const techGroups: readonly TechGroup[] = [
   },
   {
     id: 'delivery',
-    title: 'Frontend & delivery',
+    title: 'Frontend & Delivery',
     summary: 'Interfaces, containerization, CI, and source control.',
     items: [
       { name: 'Angular', slug: 'angular' },
@@ -50,7 +50,7 @@ export const techGroups: readonly TechGroup[] = [
   },
   {
     id: 'quality',
-    title: 'Quality & application security',
+    title: 'Quality & Application Security',
     summary: 'Testing service behavior and closing security findings.',
     items: [
       { name: 'Unit testing', mark: 'UT' },
