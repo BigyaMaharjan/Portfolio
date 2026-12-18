@@ -1,8 +1,10 @@
 name: Deploy site
 
-# Run from the Actions tab: "Deploy site" -> "Run workflow".
+# Deploys on every push to main, or by hand from Actions -> "Deploy site" -> "Run workflow".
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: read
