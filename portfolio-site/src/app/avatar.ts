@@ -14,11 +14,6 @@ let avatarSeq = 0;
       aria-label="Illustrated portrait of Bigya Maharjan as a hooded developer"
     >
       <defs>
-        <linearGradient [attr.id]="ringId" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="var(--accent-blue)" />
-          <stop offset="0.5" stop-color="var(--accent)" />
-          <stop offset="1" stop-color="var(--accent-warm)" />
-        </linearGradient>
         <clipPath [attr.id]="clipId">
           <circle cx="120" cy="120" r="112" />
         </clipPath>
@@ -27,7 +22,6 @@ let avatarSeq = 0;
       <circle cx="120" cy="120" r="112" fill="var(--surface-raised)" />
       <g [attr.clip-path]="'url(#' + clipId + ')'">
         <rect x="8" y="8" width="224" height="224" fill="var(--surface)" />
-        <circle cx="120" cy="96" r="86" fill="var(--accent)" opacity="0.08" />
 
         <path
           d="M58 156 C58 84 84 54 120 54 C156 54 182 84 182 156 Z"
@@ -65,12 +59,12 @@ let avatarSeq = 0;
         <path
           d="M68 112 C68 70 90 46 120 46 C150 46 172 70 172 112"
           fill="none"
-          stroke="var(--accent-warm)"
+          stroke="var(--text-muted)"
           stroke-width="9"
           stroke-linecap="round"
         />
-        <rect x="52" y="98" width="22" height="44" rx="11" fill="var(--accent-warm)" />
-        <rect x="166" y="98" width="22" height="44" rx="11" fill="var(--accent-warm)" />
+        <rect x="52" y="98" width="22" height="44" rx="11" fill="var(--text-muted)" />
+        <rect x="166" y="98" width="22" height="44" rx="11" fill="var(--text-muted)" />
 
         <path
           d="M42 220 C42 174 78 154 120 154 C162 154 198 174 198 220 Z"
@@ -85,8 +79,8 @@ let avatarSeq = 0;
         cy="120"
         r="112"
         fill="none"
-        [attr.stroke]="'url(#' + ringId + ')'"
-        stroke-width="4"
+        stroke="var(--border-strong)"
+        stroke-width="2"
       />
     </svg>
   `,
@@ -100,12 +94,11 @@ let avatarSeq = 0;
       display: block;
       max-width: 100%;
       height: auto;
-      filter: drop-shadow(0 24px 60px color-mix(in srgb, var(--accent) 22%, transparent));
+      filter: drop-shadow(0 16px 32px rgb(0 0 0 / 24%));
     }
   `,
 })
 export class Avatar {
   readonly size = input(260);
-  protected readonly ringId = `avatar-ring-${avatarSeq}`;
   protected readonly clipId = `avatar-clip-${avatarSeq++}`;
 }

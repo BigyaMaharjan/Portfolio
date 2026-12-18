@@ -74,17 +74,6 @@ export class HomePage implements AfterViewInit, OnDestroy {
     { target: 2, suffix: '', label: 'Roles at AMNIL', note: 'Intern, then associate developer.' },
   ] as const;
 
-  readonly heroLogos = [
-    'csharp',
-    'dot-net',
-    'postgresql',
-    'apachekafka',
-    'docker',
-    'angular',
-    'git',
-    'jenkins',
-  ] as const;
-
   readonly cardFacts = [
     { key: 'Class', value: 'Backend Developer' },
     { key: 'Guild', value: 'AMNIL Technologies' },
