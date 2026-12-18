@@ -38,6 +38,17 @@ export class HomePage implements AfterViewInit, OnDestroy {
   readonly copyStatus = signal('');
   readonly staticMode = signal(false);
 
+  private readonly clockFormat = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Kathmandu',
+    hour: 'numeric',
+    minute: '2-digit',
+  });
+  readonly kathmanduTime = signal(this.clockFormat.format(new Date()));
+  private readonly clockTimer = setInterval(
+    () => this.kathmanduTime.set(this.clockFormat.format(new Date())),
+    15_000,
+  );
+
   readonly timeline = [
     {
       when: 'Jan 2024 - Present',
@@ -66,12 +77,12 @@ export class HomePage implements AfterViewInit, OnDestroy {
   ] as const;
 
   readonly playerStats = [
-    { target: 5, suffix: '', label: 'Systems shipped', note: 'Banking, telecom, government, SaaS, health.' },
-    { target: 4, suffix: '', label: 'Domains worked', note: 'Banking, telecom, government, SaaS.' },
-    { target: 15, suffix: '+', label: 'Core modules optimized', note: 'Résumé-reported.' },
-    { target: 20, suffix: '%', label: 'Faster responses', note: 'Core module optimization.' },
-    { target: 30, suffix: '%', label: 'More coverage', note: 'Across client environments.' },
-    { target: 2, suffix: '', label: 'Roles at AMNIL', note: 'Intern, then associate developer.' },
+    { target: 5, suffix: '', label: 'Systems shipped' },
+    { target: 4, suffix: '', label: 'Domains' },
+    { target: 15, suffix: '+', label: 'Modules optimized' },
+    { target: 20, suffix: '%', label: 'Faster responses' },
+    { target: 30, suffix: '%', label: 'More coverage' },
+    { target: 2, suffix: '', label: 'Roles at AMNIL' },
   ] as const;
 
   readonly cardFacts = [
@@ -96,6 +107,7 @@ export class HomePage implements AfterViewInit, OnDestroy {
   }
 
   ngOnDestroy(): void {
+    clearInterval(this.clockTimer);
     this.motionObserver?.disconnect();
     this.scrollCraft?.destroy();
   }

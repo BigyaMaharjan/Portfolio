@@ -100,7 +100,7 @@
   gap: 24px;
 }
 
-.main-nav > a:not(.nav-cta) {
+.main-nav > a {
   position: relative;
   color: var(--text-secondary);
   font-size: 14px;
@@ -108,11 +108,10 @@
   transition: color var(--duration-micro) var(--ease-standard);
 }
 
-.main-nav > a:not(.nav-cta):hover {
+.main-nav > a:hover {
   color: var(--text-primary);
 }
 
-.nav-cta,
 .menu-toggle {
   min-height: 36px;
   display: inline-flex;
@@ -134,7 +133,6 @@
     color var(--duration-micro) var(--ease-standard);
 }
 
-.nav-cta:hover,
 .menu-toggle:hover {
   background: var(--surface-hover);
 }
@@ -279,7 +277,7 @@
       visibility 0s;
   }
 
-  .main-nav > a:not(.nav-cta),
+  .main-nav > a,
   .theme-toggle {
     min-height: 48px;
     display: flex;
@@ -295,11 +293,6 @@
     margin-top: 16px;
     border: 1px solid var(--border);
     border-radius: var(--radius-control);
-  }
-
-  .main-nav .nav-cta {
-    min-height: 44px;
-    margin-top: 16px;
   }
 }
 
