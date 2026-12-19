@@ -481,6 +481,13 @@
   margin-top: 32px;
 }
 
+/* Gmail's compose link is unreliable on phones and tablets; mailto covers them. */
+@media (hover: none) and (pointer: coarse) {
+  .contact__gmail {
+    display: none;
+  }
+}
+
 .contact__socials {
   display: flex;
   flex-wrap: wrap;
