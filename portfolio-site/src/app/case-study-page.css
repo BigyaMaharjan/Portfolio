@@ -69,20 +69,23 @@
   margin-top: 14px;
 }
 .case-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 1px;
   margin-top: 28px;
   border: 1px solid var(--border);
   background: var(--border);
 }
+/* Two per row; a section without a neighbour grows to fill its row. */
 .case-section {
+  flex: 1 1 40%;
+  min-width: 0;
   min-height: 180px;
   padding: 28px;
   background: color-mix(in srgb, var(--surface) 82%, var(--canvas));
 }
 .case-section--wide {
-  grid-column: 1 / -1;
+  flex-basis: 100%;
 }
 .case-section h2 {
   margin: 0 0 14px;
@@ -119,15 +122,6 @@
 }
 .decision-item p {
   margin: 7px 0;
-}
-.case-evidence-empty {
-  max-width: 700px;
-  padding: 14px 16px;
-  border-left: 2px solid var(--border-strong);
-  background: var(--surface-raised);
-  color: var(--text-secondary);
-  font-size: 11px;
-  line-height: 1.7;
 }
 .case-outcomes {
   display: grid;
@@ -193,12 +187,9 @@
   line-height: 1.7;
 }
 @media (max-width: 680px) {
-  .case-grid {
-    grid-template-columns: 1fr;
-  }
   .case-section,
   .case-section--wide {
-    grid-column: auto;
+    flex-basis: 100%;
     min-height: 0;
     padding: 22px;
   }
