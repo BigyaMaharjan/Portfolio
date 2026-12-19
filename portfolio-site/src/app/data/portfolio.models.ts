@@ -9,6 +9,7 @@ export interface Profile {
   readonly location: string;
   readonly availability: string;
   readonly email: string;
+  readonly phone: string;
   readonly shortBio: string;
   readonly longBio: string;
   readonly resumeUrl: string;

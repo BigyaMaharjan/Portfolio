@@ -37,7 +37,7 @@ export const projects: readonly Project[] = [
       'Improved query performance, background-job stability, and internal email handling in a banking intranet system.',
     context: 'A banking intranet system supporting internal application workflows.',
     problem:
-      'The résumé identifies complex SQL queries, frequently accessed data and third-party token generation, plus Hangfire timeout/crash issues, as areas addressed.',
+      'Complex SQL queries were slow, frequently accessed data and third-party tokens needed caching, and Hangfire jobs were timing out and crashing.',
     role: 'Developer',
     architecture:
       'Work covered SQL query optimization, caching of frequently accessed data and generated third-party tokens, a database schema for resilient error-message logging, custom internal mail capture, and Hangfire job scheduling.',
@@ -47,7 +47,7 @@ export const projects: readonly Project[] = [
         choice:
           'Designed a custom mail-capturing solution to intercept email internally instead of relying on Microsoft Graph.',
         tradeoff:
-          'The résumé documents the selected approach, but not further alternatives or trade-offs.',
+          'It avoids depending on Microsoft Graph, but the capture code has to be maintained in-house.',
       },
     ],
     execution:
@@ -97,7 +97,7 @@ export const projects: readonly Project[] = [
       'The application needed security mechanisms to address vulnerabilities identified during VAPT assessments.',
     role: 'Developer',
     architecture:
-      'Implemented request rate limiting, concurrent-login restrictions, and Google reCAPTCHA integration. The résumé also notes Angular interface components for daily-user workflows.',
+      'Implemented request rate limiting, concurrent-login restrictions, and Google reCAPTCHA integration, alongside Angular interface components for daily-user workflows.',
     decisions: [],
     execution:
       'Implemented the security controls and designed Angular interface components to support daily-user workflows.',
@@ -116,20 +116,13 @@ export const projects: readonly Project[] = [
     problem: 'Users needed to upload property images and videos and present them as virtual tours.',
     role: 'Developer',
     architecture:
-      'The résumé describes a microservices-based application supporting media uploads and virtual tour creation. Specific service boundaries, storage, and deployment details are not listed.',
+      'A microservices-based application handles property photo and video uploads and the creation of virtual tours from them.',
     decisions: [],
     execution:
       'Developed the microservices-based application supporting property media uploads and virtual tour creation.',
     stack: ['C#', '.NET', 'Microservices', 'Image/video uploads'],
     outcomes: [],
     relatedProjects: [],
-    storeLinks: [
-      {
-        platform: 'Google Play',
-        url: 'https://play.google.com/store/search?q=global+chautari&c=apps&hl=en',
-      },
-      { platform: 'App Store', url: 'https://apps.apple.com/np/app/global-chautari/id6777895784' },
-    ],
     featured: true,
   },
 ];
