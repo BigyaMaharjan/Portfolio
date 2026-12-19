@@ -59,9 +59,9 @@
         <h2>How it works</h2>
         <p>{{ item.architecture }}</p>
       </section>
-      <section class="case-section">
-        <h2>Engineering decisions</h2>
-        @if (item.decisions.length > 0) {
+      @if (item.decisions.length > 0) {
+        <section class="case-section">
+          <h2>Engineering decisions</h2>
           @for (decision of item.decisions; track decision.title) {
             <article class="decision-item">
               <h3>{{ decision.title }}</h3>
@@ -69,19 +69,15 @@
               <p><span>Trade-off</span> {{ decision.tradeoff }}</p>
             </article>
           }
-        } @else {
-          <p class="case-evidence-empty">
-            Engineering alternatives and trade-offs are not specified in the supplied résumé.
-          </p>
-        }
-      </section>
+        </section>
+      }
       <section class="case-section">
         <h2>Execution</h2>
         <p>{{ item.execution }}</p>
       </section>
-      <section class="case-section case-section--wide">
-        <h2>Outcomes</h2>
-        @if (item.outcomes.length > 0) {
+      @if (item.outcomes.length > 0) {
+        <section class="case-section case-section--wide">
+          <h2>Outcomes</h2>
           <div class="case-outcomes">
             @for (outcome of item.outcomes; track outcome.label) {
               <article>
@@ -91,13 +87,8 @@
               </article>
             }
           </div>
-        } @else {
-          <p class="case-evidence-empty">
-            The résumé does not list project-specific measured results. Role-level impact is shown
-            on the homepage.
-          </p>
-        }
-      </section>
+        </section>
+      }
       @if (item.lessons) {
         <section class="case-section">
           <h2>Lessons</h2>
