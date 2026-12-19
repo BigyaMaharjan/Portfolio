@@ -6,6 +6,7 @@ export const profile: Profile = {
   location: 'Kathmandu, Nepal',
   availability: 'Open to work',
   email: 'bigyamaharjan2000@gmail.com',
+  phone: '+977 9840221233',
   shortBio:
     "I'm naturally curious about how things work under the hood. Whether it's tracking down a slow query, fixing a stubborn background job, or designing a cleaner way to solve a problem, I enjoy the process of figuring things out. I'm always learning, experimenting, and looking for a better way to build things.",
   longBio:

@@ -443,9 +443,19 @@
   line-height: 1.65;
 }
 
-.contact__email {
-  display: inline-block;
+.contact__direct {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
   margin-top: 24px;
+}
+
+.contact__direct a {
+  --icon-size: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
   color: var(--text-primary);
   font-family: var(--font-display);
   font-size: clamp(22px, 3vw, 32px);
@@ -457,7 +467,7 @@
   transition: text-decoration-color var(--duration-micro) var(--ease-standard);
 }
 
-.contact__email:hover {
+.contact__direct a:hover {
   text-decoration-thickness: 2px;
 }
 
@@ -466,13 +476,6 @@
   flex-wrap: wrap;
   gap: 12px;
   margin-top: 32px;
-}
-
-/* Gmail's compose link is unreliable on phones and tablets; mailto covers them. */
-@media (hover: none) and (pointer: coarse) {
-  .contact__gmail {
-    display: none;
-  }
 }
 
 .contact__socials {
@@ -485,11 +488,13 @@
 }
 
 .contact__socials a {
+  --icon-size: 24px;
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
+  min-height: 44px;
   color: var(--text-secondary);
-  font-size: 14px;
+  font-size: 18px;
   text-decoration: none;
   transition: color var(--duration-micro) var(--ease-standard);
 }
