@@ -60,7 +60,6 @@ export interface Project {
   readonly githubUrl?: string;
   readonly liveUrl?: string;
   readonly storeLinks?: readonly ProjectStoreLink[];
-  readonly confidentiality: string;
   readonly featured: boolean;
 }
 
