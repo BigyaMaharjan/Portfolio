@@ -15,10 +15,11 @@ import { education, experience, experienceSectors } from './data/experience.data
 import { profile } from './data/profile.data';
 import { projects } from './data/projects.data';
 import { techGroups } from './data/tech-stack.data';
+import { Icon } from './icon';
 
 @Component({
   selector: 'app-home-page',
-  imports: [RouterLink, Avatar],
+  imports: [RouterLink, Avatar, Icon],
   templateUrl: './home-page.html',
   styleUrl: './home-page.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

@@ -8,10 +8,10 @@
           works, then making it work better.
         </p>
         <div class="hero__actions">
-          <a class="button button--primary" href="#work"
-            >See my work <span aria-hidden="true">&#8595;</span></a
+          <a class="button button--primary" href="#work">See my work</a>
+          <a class="button button--ghost" [href]="profile.resumeUrl" download
+            ><app-icon name="download" />Résumé</a
           >
-          <a class="button button--ghost" [href]="profile.resumeUrl" download>Résumé</a>
         </div>
         <p class="hero__meta">
           <span class="hero__status"
@@ -58,7 +58,6 @@
   <section id="about" class="section about" aria-labelledby="about-title">
     <div class="page-shell about__grid">
       <div class="about__aside" data-sc-in>
-        <p class="eyebrow">About</p>
         <div class="about__block">
           <span class="mono">Focus areas</span>
           <div class="tag-list">
@@ -89,7 +88,6 @@
     <div class="page-shell">
       <div class="section-head">
         <div class="section-head__text">
-          <p class="eyebrow">Tech stack</p>
           <h2 id="stack-title">Tools I reach for, end to end</h2>
           <p>
             One shared toolbox across every system I build. Grouped by where it sits in the stack,
@@ -135,11 +133,9 @@
     <div class="page-shell">
       <div class="section-head">
         <div class="section-head__text">
-          <p class="eyebrow">Work</p>
           <h2 id="work-title">Systems I've shipped</h2>
           <p>Five builds across four domains. Each one opens the full case study.</p>
         </div>
-        <span class="section-index">{{ projects.length }} systems</span>
       </div>
 
       <ol class="work-index">
@@ -152,7 +148,6 @@
                 <span class="work-row__lead">{{ project.oneLiner }}</span>
               </span>
               <span class="work-row__cat mono">{{ project.category }}</span>
-              <span class="work-row__arrow" aria-hidden="true">&#8594;</span>
             </a>
           </li>
         }
@@ -164,7 +159,6 @@
     <div class="page-shell">
       <div class="section-head">
         <div class="section-head__text">
-          <p class="eyebrow">Journey</p>
           <h2 id="journey-title">From classroom to production</h2>
           <p>From a learner to a developer.</p>
         </div>
@@ -195,12 +189,13 @@
 
   <section id="contact" class="section contact" aria-labelledby="contact-title">
     <div class="page-shell contact__inner" data-sc-in>
-      <p class="eyebrow">Contact</p>
       <h2 id="contact-title">Say hello</h2>
       <p class="contact__lede">I'm open to backend work. Email reaches me fastest.</p>
       <a class="contact__email" [href]="'mailto:' + profile.email">{{ profile.email }}</a>
       <div class="contact__actions">
-        <a class="button" [href]="'mailto:' + profile.email + '?subject=Backend%20role'">Email me</a>
+        <a class="button" [href]="'mailto:' + profile.email + '?subject=Backend%20role'"
+          ><app-icon name="mail" />Email me</a
+        >
         <a
           class="button button--ghost contact__gmail"
           [href]="'https://mail.google.com/mail/?view=cm&fs=1&to=' + profile.email + '&su=Backend%20role'"
@@ -208,14 +203,16 @@
           rel="noopener noreferrer"
           >Open in Gmail</a
         >
-        <a class="button button--ghost" [href]="profile.resumeUrl" download>Download résumé</a>
+        <a class="button button--ghost" [href]="profile.resumeUrl" download
+          ><app-icon name="download" />Download résumé</a
+        >
       </div>
       <div class="contact__socials">
         <a [href]="profile.social.github" target="_blank" rel="noopener noreferrer"
-          >GitHub <span aria-hidden="true">&#8599;</span></a
+          ><app-icon name="github" />GitHub</a
         >
         <a [href]="profile.social.linkedin" target="_blank" rel="noopener noreferrer"
-          >LinkedIn <span aria-hidden="true">&#8599;</span></a
+          ><app-icon name="linkedin" />LinkedIn</a
         >
       </div>
     </div>

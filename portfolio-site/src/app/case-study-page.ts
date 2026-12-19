@@ -3,10 +3,11 @@ import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import type { Project } from './data/portfolio.models';
 import { projects } from './data/projects.data';
+import { Icon } from './icon';
 
 @Component({
   selector: 'app-case-study-page',
-  imports: [RouterLink],
+  imports: [RouterLink, Icon],
   templateUrl: './case-study-page.html',
   styleUrl: './case-study-page.css',
   changeDetection: ChangeDetectionStrategy.OnPush,

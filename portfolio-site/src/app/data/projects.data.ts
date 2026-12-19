@@ -4,7 +4,6 @@ export const projects: readonly Project[] = [
   {
     slug: 'ncell-modular',
     name: 'Ncell Modular',
-    eyebrow: 'PROFESSIONAL PROJECT',
     category: 'Telecom · Recharge workflows',
     oneLiner:
       'Automated scheduled and low-balance recharges through background jobs, webhooks, and Kafka messages.',
@@ -34,7 +33,6 @@ export const projects: readonly Project[] = [
   {
     slug: 'gibl-banking-intranet',
     name: 'Banking Intranet System (GIBL)',
-    eyebrow: 'PROFESSIONAL PROJECT',
     category: 'Banking · Enterprise application',
     oneLiner:
       'Improved query performance, background-job stability, and internal email handling in a banking intranet system.',
@@ -71,7 +69,6 @@ export const projects: readonly Project[] = [
   {
     slug: 'access-control-management',
     name: 'Access Control Management System',
-    eyebrow: 'PROFESSIONAL PROJECT',
     category: 'Enterprise application · Workflow automation',
     oneLiner:
       'Defined operations and applications, then created workflow instances and application tasks from the selected operation.',
@@ -94,7 +91,6 @@ export const projects: readonly Project[] = [
   {
     slug: 'medical-inventory-system',
     name: 'Medical Inventory System',
-    eyebrow: 'PROFESSIONAL PROJECT',
     category: 'Healthcare · Application security',
     oneLiner:
       'Addressed VAPT-identified vulnerabilities with rate limiting, concurrent-login restrictions, and Google reCAPTCHA.',
@@ -117,7 +113,6 @@ export const projects: readonly Project[] = [
   {
     slug: 'property-tour-system',
     name: 'Property Tour System',
-    eyebrow: 'PROFESSIONAL PROJECT',
     category: 'SaaS · Microservices',
     oneLiner:
       'A microservices-based application where users upload property photos and videos and create virtual tours.',
