@@ -481,13 +481,6 @@
   margin-top: 32px;
 }
 
-.contact__status {
-  margin: 16px 0 0;
-  color: var(--text-secondary);
-  font-family: var(--font-mono);
-  font-size: 12px;
-}
-
 .contact__socials {
   display: flex;
   flex-wrap: wrap;

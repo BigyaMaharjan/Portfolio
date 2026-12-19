@@ -35,7 +35,6 @@ export class HomePage implements AfterViewInit, OnDestroy {
   readonly techGroups = techGroups;
   readonly projects = projects;
   readonly experienceSectors = experienceSectors;
-  readonly copyStatus = signal('');
   readonly staticMode = signal(false);
 
   private readonly clockFormat = new Intl.DateTimeFormat('en-US', {
@@ -110,15 +109,6 @@ export class HomePage implements AfterViewInit, OnDestroy {
     clearInterval(this.clockTimer);
     this.motionObserver?.disconnect();
     this.scrollCraft?.destroy();
-  }
-
-  async copyEmail(): Promise<void> {
-    try {
-      await navigator.clipboard.writeText(this.profile.email);
-      this.copyStatus.set('Email copied');
-    } catch {
-      this.copyStatus.set('Copy unavailable. Email: ' + this.profile.email);
-    }
   }
 
   private syncMotion(root: HTMLElement): void {
