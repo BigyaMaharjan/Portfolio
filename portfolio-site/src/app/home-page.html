@@ -200,12 +200,9 @@
       <p class="contact__lede">I'm open to backend work. Email reaches me fastest.</p>
       <a class="contact__email" [href]="'mailto:' + profile.email">{{ profile.email }}</a>
       <div class="contact__actions">
-        <button class="button" type="button" (click)="copyEmail()">Copy email</button>
+        <a class="button" [href]="'mailto:' + profile.email + '?subject=Backend%20role'">Email me</a>
         <a class="button button--ghost" [href]="profile.resumeUrl" download>Download résumé</a>
       </div>
-      @if (copyStatus()) {
-        <p class="contact__status" role="status">{{ copyStatus() }}</p>
-      }
       <div class="contact__socials">
         <a [href]="profile.social.github" target="_blank" rel="noopener noreferrer"
           >GitHub <span aria-hidden="true">&#8599;</span></a
