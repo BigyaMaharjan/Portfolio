@@ -43,7 +43,6 @@ export interface ProjectDecision {
 export interface Project {
   readonly slug: string;
   readonly name: string;
-  readonly eyebrow: string;
   readonly category: string;
   readonly oneLiner: string;
   readonly context: string;

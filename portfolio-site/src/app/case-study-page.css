@@ -60,6 +60,9 @@
   gap: 20px;
 }
 .case-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   color: var(--accent);
 }
 .case-store-links {
@@ -82,7 +85,7 @@
   grid-column: 1 / -1;
 }
 .case-section h2 {
-  margin: 10px 0 14px;
+  margin: 0 0 14px;
   font-family: var(--font-display);
   font-size: 24px;
   font-weight: 400;
@@ -158,8 +161,7 @@
   font-weight: 400;
 }
 .related-work__link {
-  display: inline-flex;
-  gap: 8px;
+  display: inline-block;
   margin: 8px 18px 0 0;
   color: var(--accent);
   text-decoration: none;
@@ -184,7 +186,7 @@
 .case-empty h1 {
   font-size: clamp(42px, 7vw, 72px);
 }
-.case-empty > p:not(.eyebrow) {
+.case-empty > p {
   margin-bottom: 28px;
   color: var(--text-secondary);
   font-size: 17px;

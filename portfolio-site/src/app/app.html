@@ -20,9 +20,7 @@
       (click)="toggleMenu()"
     >
       <span>{{ menuOpen() ? 'Close' : 'Menu' }}</span>
-      <span class="menu-toggle__icon" aria-hidden="true">{{
-        menuOpen() ? '&#10005;' : '&#9776;'
-      }}</span>
+      <app-icon [name]="menuOpen() ? 'close' : 'menu'" />
     </button>
 
     <button
@@ -56,9 +54,7 @@
         "
         (click)="themePreference.toggle()"
       >
-        <span aria-hidden="true">{{
-          themePreference.theme() === 'dark' ? '&#9788;' : '&#9790;'
-        }}</span>
+        <app-icon [name]="themePreference.theme() === 'dark' ? 'sun' : 'moon'" />
         <span>{{ themePreference.theme() === 'dark' ? 'Light' : 'Dark' }}</span>
       </button>
     </nav>
@@ -77,9 +73,7 @@
       <p>{{ profile.title }} <span aria-hidden="true">/</span> {{ profile.location }}</p>
     </div>
     <div class="footer-controls">
-      <a class="back-to-top" href="#main-content"
-        >Back to top <span aria-hidden="true">&#8593;</span></a
-      >
+      <a class="back-to-top" href="#main-content">Back to top</a>
     </div>
   </div>
   <p class="footer-copyright">© {{ currentYear }} {{ profile.name }}</p>

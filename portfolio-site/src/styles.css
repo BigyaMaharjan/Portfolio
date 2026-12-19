@@ -136,7 +136,7 @@ summary:focus-visible,
 }
 
 .section-head h2 {
-  margin: 12px 0 0;
+  margin: 0;
   font-family: var(--font-display);
   font-size: clamp(32px, 3.6vw, 48px);
   font-weight: 400;
@@ -150,14 +150,6 @@ summary:focus-visible,
   color: var(--text-secondary);
   font-size: clamp(14px, 1.3vw, 16px);
   line-height: 1.65;
-}
-
-.section-index {
-  flex: 0 0 auto;
-  color: var(--text-muted);
-  font-family: var(--font-mono);
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
 }
 
 .eyebrow {

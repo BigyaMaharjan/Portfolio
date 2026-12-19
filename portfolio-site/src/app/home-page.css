@@ -296,7 +296,7 @@
 
 .work-row {
   display: grid;
-  grid-template-columns: 48px minmax(0, 1fr) minmax(160px, 240px) 24px;
+  grid-template-columns: 48px minmax(0, 1fr) minmax(160px, 240px);
   align-items: baseline;
   gap: 24px;
   padding: 24px 8px;
@@ -331,19 +331,6 @@
   color: var(--text-secondary);
   font-size: 14px;
   line-height: 1.6;
-}
-
-.work-row__arrow {
-  color: var(--text-muted);
-  text-align: right;
-  transition:
-    transform var(--duration-micro) var(--ease-standard),
-    color var(--duration-micro) var(--ease-standard);
-}
-
-.work-row:hover .work-row__arrow {
-  transform: translateX(4px);
-  color: var(--text-primary);
 }
 
 /* Journey */
@@ -441,7 +428,7 @@
 }
 
 .contact__inner h2 {
-  margin: 12px 0 0;
+  margin: 0;
   font-family: var(--font-display);
   font-size: clamp(40px, 5vw, 64px);
   font-weight: 400;
@@ -498,6 +485,9 @@
 }
 
 .contact__socials a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   color: var(--text-secondary);
   font-size: 14px;
   text-decoration: none;
@@ -529,7 +519,7 @@
   }
 
   .work-row {
-    grid-template-columns: 32px minmax(0, 1fr) 16px;
+    grid-template-columns: 32px minmax(0, 1fr);
     gap: 16px;
     padding-inline: 0;
   }

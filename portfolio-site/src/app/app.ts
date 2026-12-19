@@ -18,10 +18,11 @@ import { filter } from 'rxjs';
 import { ThemePreferenceService } from './core/theme-preference.service';
 import { profile } from './data/profile.data';
 import { projects } from './data/projects.data';
+import { Icon } from './icon';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterLink, RouterOutlet],
+  imports: [RouterLink, RouterOutlet, Icon],
   templateUrl: './app.html',
   styleUrl: './app.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
