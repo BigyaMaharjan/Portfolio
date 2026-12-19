@@ -201,6 +201,13 @@
       <a class="contact__email" [href]="'mailto:' + profile.email">{{ profile.email }}</a>
       <div class="contact__actions">
         <a class="button" [href]="'mailto:' + profile.email + '?subject=Backend%20role'">Email me</a>
+        <a
+          class="button button--ghost"
+          [href]="'https://mail.google.com/mail/?view=cm&fs=1&to=' + profile.email + '&su=Backend%20role'"
+          target="_blank"
+          rel="noopener noreferrer"
+          >Open in Gmail</a
+        >
         <a class="button button--ghost" [href]="profile.resumeUrl" download>Download résumé</a>
       </div>
       <div class="contact__socials">
