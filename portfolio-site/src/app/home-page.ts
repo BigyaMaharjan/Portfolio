@@ -51,7 +51,7 @@ export class HomePage implements AfterViewInit, OnDestroy {
 
   readonly timeline = [
     {
-      when: 'Jan 2024 - Present',
+      when: 'Apr 2024 - Present',
       title: experience[0].role,
       org: `${experience[0].company} / ${experience[0].location}`,
       detail: experience[0].summary,
@@ -59,11 +59,19 @@ export class HomePage implements AfterViewInit, OnDestroy {
       current: true,
     },
     {
-      when: 'May - Aug 2023',
+      when: 'Jan 2024 - Mar 2026',
       title: experience[1].role,
       org: `${experience[1].company} / ${experience[1].location}`,
       detail: experience[1].summary,
       stack: experience[1].stack,
+      current: false,
+    },
+    {
+      when: 'May - Aug 2023',
+      title: experience[2].role,
+      org: `${experience[2].company} / ${experience[2].location}`,
+      detail: experience[2].summary,
+      stack: experience[2].stack,
       current: false,
     },
     {
@@ -77,7 +85,7 @@ export class HomePage implements AfterViewInit, OnDestroy {
   ] as const;
 
   readonly playerStats = [
-    { target: 5, suffix: '', label: 'Systems shipped' },
+    { target: 6, suffix: '', label: 'Systems shipped' },
     { target: 4, suffix: '', label: 'Domains' },
     { target: 15, suffix: '+', label: 'Modules optimized' },
     { target: 20, suffix: '%', label: 'Faster responses' },
@@ -87,7 +95,7 @@ export class HomePage implements AfterViewInit, OnDestroy {
 
   readonly cardFacts = [
     { key: 'Class', value: 'Backend Developer' },
-    { key: 'Guild', value: 'AMNIL Technologies' },
+    { key: 'Guild', value: 'InfoDevelopers' },
     { key: 'Server', value: profile.location },
     { key: 'Status', value: profile.availability },
   ] as const;

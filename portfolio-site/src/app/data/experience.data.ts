@@ -11,12 +11,25 @@ export const education: readonly Education[] = [
 
 export const experience: readonly Experience[] = [
   {
+    company: 'InfoDevelopers Pvt. Ltd',
+    role: 'Software Developer',
+    location: 'Sanepa, Lalitpur',
+    start: 'April 2024',
+    end: 'Present',
+    summary: 'Develops Oracle PL/SQL procedures and scheduled jobs for banking systems.',
+    highlights: [
+      'Developed and optimized PL/SQL stored procedures for bulk loan payments, Day-End and Year-End operations, and backdated foreign exchange calculations.',
+      'Automated recurring banking processes with Oracle DBMS Scheduler jobs, reducing manual work.',
+    ],
+    stack: ['Oracle', 'PL/SQL'],
+  },
+  {
     company: 'AMNIL Technologies',
     role: 'Associate Software Developer',
     location: 'Manbhawan, Lalitpur',
     start: 'January 2024',
-    end: 'Present',
-    summary: 'Contributes to software development projects using .NET technologies.',
+    end: 'March 2026',
+    summary: 'Contributed to software development projects using .NET technologies.',
     highlights: [
       'Developed and optimized 15+ core modules using .NET frameworks.',
       'Reduced system response times by 20% through core module optimization.',

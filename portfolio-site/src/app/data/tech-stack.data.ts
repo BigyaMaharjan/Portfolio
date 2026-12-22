@@ -31,6 +31,7 @@ export const techGroups: readonly TechGroup[] = [
     items: [
       { name: 'PostgreSQL', slug: 'postgresql' },
       { name: 'SQL Server', slug: 'microsoftsqlserver' },
+      { name: 'Oracle PL/SQL', mark: 'PL' },
       { name: 'Apache Kafka', slug: 'apachekafka' },
       { name: 'Hangfire', mark: 'HF' },
       { name: 'Workflow Core', mark: 'WC' },
