@@ -86,6 +86,27 @@ export const projects: readonly Project[] = [
     featured: true,
   },
   {
+    slug: 'file-folder-storage-system',
+    name: 'File/Folder Storage System',
+    category: 'File storage · Microservices',
+    oneLiner:
+      'A .NET microservices system with 15+ modular services and encrypted storage for user files.',
+    context:
+      'A file and folder storage system built from modular .NET services, including Payment, Customer Management, and Subscription.',
+    problem:
+      'Users needed to store and manage files securely, on a system flexible enough to support many separate services.',
+    role: 'Developer',
+    architecture:
+      'A microservices system integrates 15+ modular services, including Payment, Customer Management, and Subscription, alongside file storage protected with industry-standard encryption.',
+    decisions: [],
+    execution:
+      'Designed and implemented the microservices system and built the secure file storage that lets users manage their files.',
+    stack: ['C#', '.NET', 'Microservices'],
+    outcomes: [],
+    relatedProjects: [],
+    featured: true,
+  },
+  {
     slug: 'medical-inventory-system',
     name: 'Medical Inventory System',
     category: 'Healthcare · Application security',
